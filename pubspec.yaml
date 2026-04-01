@@ -1,0 +1,85 @@
+name: matrix_client
+description: "Nexus — A premium Matrix messenger"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Matrix
+  matrix: any
+
+  # State Management
+  flutter_riverpod: any
+
+  # Navigation
+  go_router: any
+
+  # Storage & Paths
+  hive: any
+  hive_flutter: any
+  flutter_secure_storage: any
+  path_provider: any
+  shared_preferences: any
+
+  # UI & Design
+  google_fonts: any
+  cached_network_image: any
+  shimmer: any
+  flutter_animate: any
+  animations: any
+  gap: any
+
+  # Media
+  image_picker: any
+  file_picker: any
+  video_player: any
+  photo_view: any
+
+  # Utilities
+  url_launcher: any
+  share_plus: any
+  intl: any
+  connectivity_plus: any
+  permission_handler: any
+  collection: any
+  mime: any
+  timeago: any
+
+  # Notifications
+  flutter_local_notifications: any
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.2
+  flutter_html: ^3.0.0
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  flutter_linkify: ^6.0.0
+  linkify: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
